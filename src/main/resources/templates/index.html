@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ví Căn Tin</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+</head>
+<body class="">
+<div class="container mt-5">
+    <div class="">
+        <div class="card-header">
+            <h3 class="mb-0">Ví Căn Tin</h3>
+        </div>
+        <div class="card-body">
+
+            <h5 class="mt-3">Chuyển Tiền</h5>
+            <form action="/transfer" method="post" class="mb-4">
+                <div class="form-group">
+                    <label>Mã Ví Nguồn</label>
+                    <input type="number" name="fromWalletId" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Mã Ví Đích</label>
+                    <input type="number" name="toWalletId" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Số Tiền</label>
+                    <input type="number" name="amount" step="1000" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-success btn-block">Chuyển Tiền</button>
+            </form>
+
+            <hr>
+
+            <h5>Kiểm Tra Số Dư</h5>
+            <form action="/wallet" method="get" class="mb-4">
+                <div class="form-group">
+                    <label>Mã Ví</label>
+                    <input type="number" name="id" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-info btn-block"> Số Dư</button>
+            </form>
+
+            <a href="/transaction" class="btn btn-secondary btn-block">Xem Lịch Sử Giao Dịch</a>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
